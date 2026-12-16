@@ -12,7 +12,13 @@
 
 # 📊 GitHub Stats:
 
+<!-- GITHUB_STATS_START -->
+<img src="./stats-card.svg" alt="GitHub profile statistics" />
+<!-- GITHUB_STATS_END -->
 
+<!-- GITHUB_STREAK_START -->
+<img src="./streak-badge.svg" width="300" alt="Current GitHub contribution streak" />
+<!-- GITHUB_STREAK_END -->
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Chitundu15&theme=dark&no-frame=true&no-bg=true&margin-w=4)
