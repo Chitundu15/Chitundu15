@@ -11,12 +11,7 @@
 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Chitundu15&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
-<!-- GITHUB_STREAK_START -->
-🔥 GitHub Streak: **1 day**
-<!-- GITHUB_STREAK_END -->
-<br/>
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Chitundu15&theme=dark&hide_border=true)](https://git.io/streak-stats)
+
 
 
 ## 🏆 GitHub Trophies
