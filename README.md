@@ -16,7 +16,7 @@
 🔥 GitHub Streak: **1 day**
 <!-- GITHUB_STREAK_END -->
 <br/>
-<img src="./streak-badge.svg" width="300" />
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Chitundu15&theme=dark&hide_border=true)](https://git.io/streak-stats)
 
 
 ## 🏆 GitHub Trophies
