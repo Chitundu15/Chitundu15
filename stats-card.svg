@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="176" viewBox="0 0 640 176" role="img" aria-labelledby="title description">
-  <title id="title">GitHub profile statistics for Chitundu15</title>
+  <title id="title">GitHub profile statistics for Chitundu📊</title>
   <desc id="description">Contributions in the past year, public repositories, stars, and followers.</desc>
   <style>
     .card { fill: #0d1117; stroke: #30363d; }
@@ -8,7 +8,7 @@
     .value { fill: #58a6ff; font: 600 22px system-ui, sans-serif; }
   </style>
   <rect class="card" x="1" y="1" width="638" height="174" rx="12" />
-  <text class="heading" x="24" y="39">GitHub stats for Chitundu15</text>
+  <text class="heading" x="24" y="39">GitHub stats for Chitundu📊</text>
   
         <g transform="translate(24, 0)">
           <text class="label" x="0" y="91">Contributions (year)</text>
