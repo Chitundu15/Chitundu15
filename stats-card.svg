@@ -1,12 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="176" viewBox="0 0 640 176" role="img" aria-labelledby="title description">
   <title id="title">GitHub profile statistics for Chitundu15</title>
-  <desc id="description">Statistics will appear after the profile workflow runs.</desc>
+  <desc id="description">Contributions in the past year, public repositories, stars, and followers.</desc>
   <style>
     .card { fill: #0d1117; stroke: #30363d; }
     .heading { fill: #f0f6fc; font: 600 18px system-ui, sans-serif; }
-    .message { fill: #8b949e; font: 14px system-ui, sans-serif; }
+    .label { fill: #8b949e; font: 12px system-ui, sans-serif; }
+    .value { fill: #58a6ff; font: 600 22px system-ui, sans-serif; }
   </style>
   <rect class="card" x="1" y="1" width="638" height="174" rx="12" />
-  <text class="heading" x="24" y="48">GitHub stats for Chitundu15</text>
-  <text class="message" x="24" y="87">Stats update after the profile workflow runs.</text>
+  <text class="heading" x="24" y="39">GitHub stats for Chitundu15</text>
+  
+        <g transform="translate(24, 0)">
+          <text class="label" x="0" y="91">Contributions (year)</text>
+          <text class="value" x="0" y="130">66</text>
+        </g>
+        <g transform="translate(178, 0)">
+          <text class="label" x="0" y="91">Public repositories</text>
+          <text class="value" x="0" y="130">4</text>
+        </g>
+        <g transform="translate(332, 0)">
+          <text class="label" x="0" y="91">Stars</text>
+          <text class="value" x="0" y="130">0</text>
+        </g>
+        <g transform="translate(486, 0)">
+          <text class="label" x="0" y="91">Followers</text>
+          <text class="value" x="0" y="130">4</text>
+        </g>
 </svg>

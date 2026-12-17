@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="76" viewBox="0 0 300 76" role="img" aria-labelledby="title">
-  <title id="title">Current GitHub contribution streak</title>
+  <title id="title">Current GitHub contribution streak: 1 day</title>
   <rect width="300" height="76" rx="12" fill="#0d1117" stroke="#30363d" />
   <text x="22" y="31" fill="#f0883e" font-family="system-ui, sans-serif" font-size="13" font-weight="600">CURRENT GITHUB STREAK</text>
-  <text x="22" y="58" fill="#8b949e" font-family="system-ui, sans-serif" font-size="14">Run the profile workflow to update.</text>
+  <text x="22" y="58" fill="#f0f6fc" font-family="system-ui, sans-serif" font-size="20" font-weight="700">1 day streak 🔥</text>
 </svg>
